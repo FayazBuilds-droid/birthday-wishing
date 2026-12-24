@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#130d2b">
+  <title>Happy 20th Birthday Nebuhan! 🎂</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Welcome screen -->
+  <div id="intro">
+    <div class="intro-orb orb-one"></div>
+    <div class="intro-orb orb-two"></div>
+    <div class="intro-content">
+      <div class="intro-emoji">🎂</div>
+      <p class="intro-overline">A SPECIAL DAY • A SPECIAL PERSON</p>
+      <h1>Something <span>Magical</span><br>is waiting...</h1>
+      <p class="intro-message">A little birthday surprise for</p>
+      <div class="intro-name">Nebuhan ✨</div>
+      <button id="open" class="primary-btn">Open Your Surprise <span>🎁</span></button>
+    </div>
+    <div class="intro-bottom">MADE WITH LOVE & LOTS OF SPARKLES</div>
+  </div>
+
+  <div id="glow"></div>
+  <canvas id="c"></canvas>
+  <div id="stars"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-top">
+      <span class="top-pill"><span class="live-dot"></span> TODAY IS ALL ABOUT YOU</span>
+    </div>
+
+    <div class="hero-decoration decor-left">✦</div>
+    <div class="hero-decoration decor-right">✧</div>
+
+    <div class="hero-label">LET THE CELEBRATION BEGIN</div>
+
+    <div class="birthday-icon">
+      <div class="icon-orbit orbit-one">✨</div>
+      <div class="icon-orbit orbit-two">⭐</div>
+      <div class="cake-icon">🎂</div>
+    </div>
+
+    <div class="age-wrap">
+      <div class="age-ring"></div>
+      <div class="age">
+        <span id="ageNum">20</span>
+        <small>YEARS</small>
+      </div>
+    </div>
+
+    <h1 id="title">
+      <span class="line">Happy 20th Birthday,</span>
+      <span class="line name-line">Nebuhan!</span>
+    </h1>
+
+    <p id="typed" class="typed"></p>
+
+    <div class="hero-buttons">
+      <button class="primary-btn" onclick="party()">Celebrate Now <span>🎉</span></button>
+      <a class="secondary-btn" href="#message">Explore Your Surprise <span>↓</span></a>
+    </div>
+
+    <div class="scroll-hint">
+      <span></span>
+      SCROLL TO EXPLORE
+    </div>
+  </section>
+
+  <!-- Birthday message -->
+  <section class="section reveal" id="message">
+    <div class="section-tag">01 / A LITTLE MESSAGE</div>
+    <h2>A day as special <span>as you!</span></h2>
+    <p class="section-subtitle">A few words for someone worth celebrating.</p>
+
+    <div class="message-card glass-card">
+      <div class="card-sparkle sparkle-one">✦</div>
+      <div class="card-sparkle sparkle-two">✧</div>
+      <div class="message-emoji">💌</div>
+      <p>
+        Nebuhan, happy 20th birthday! Wishing you a year filled with
+        wonderful memories, exciting opportunities, endless laughter,
+        and beautiful moments. Keep chasing your dreams, keep being
+        yourself, and never stop discovering how amazing life can be.
+        May this new chapter bring you everything good that you deserve.
+      </p>
+      <div class="message-sign">Have an amazing year ahead! 💜</div>
+    </div>
+  </section>
+
+  <!-- Reasons -->
+  <section class="section reveal">
+    <div class="section-tag">02 / THE LITTLE THINGS</div>
+    <h2>Reasons to <span>celebrate you</span></h2>
+    <p class="section-subtitle">Tap each card and discover a little message.</p>
+
+    <div class="grid" id="reasons"></div>
+  </section>
+
+  <!-- Wishes -->
+  <section class="section reveal">
+    <div class="section-tag">03 / WISHES & GOOD VIBES</div>
+    <h2>A little box of <span>happiness</span></h2>
+    <p class="section-subtitle">Every click brings a new birthday wish.</p>
+
+    <div class="wish-card glass-card">
+      <div class="wish-icon">🌈</div>
+      <div id="wish" class="wish">Your next little wish is waiting...</div>
+      <div class="wish-decoration">✦ ✧ ✦</div>
+    </div>
+
+    <button id="wishBtn" class="primary-btn wish-button">
+      Get a Birthday Wish <span>💫</span>
+    </button>
+  </section>
+
+  <!-- Gift -->
+  <section class="section reveal gift-section">
+    <div class="section-tag">04 / ONE LAST SURPRISE</div>
+    <h2>Your birthday gift <span>is here!</span></h2>
+    <p class="section-subtitle">Go on... tap the gift box.</p>
+
+    <div class="gift-area">
+      <div class="gift-glow"></div>
+      <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open birthday gift" onclick="openGift()">🎁</div>
+      <div class="gift-hint">TAP TO OPEN</div>
+    </div>
+
+    <div class="glass-card surprise-card" id="surprise">
+      <div class="surprise-icon">🎊</div>
+      <h3>Surprise, Nebuhan!</h3>
+      <p>
+        Here's to 20 years of memories and a whole lot of new adventures.
+        May your days be colourful, your dreams be big, and your happiness
+        be endless. Keep shining and make this year unforgettable!
+      </p>
+      <div class="surprise-footer">HAPPY 20TH BIRTHDAY! 💜</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-stars">✦ ✧ ✦</div>
+    <h2>Keep <span>Shining!</span></h2>
+    <p>May your next chapter be your best one yet.</p>
+    <div class="footer-name">Nebuhan • 20</div>
+    <div class="footer-credit">MADE WITH 💜 BY MOHAMMAD FAYAZ</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
