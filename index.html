@@ -2,161 +2,303 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#130d2b">
-  <title>Happy 20th Birthday Nebuhan! 🎂</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 20th Birthday Nebuhan!</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Welcome screen -->
-  <div id="intro">
-    <div class="intro-orb orb-one"></div>
-    <div class="intro-orb orb-two"></div>
-    <div class="intro-content">
-      <div class="intro-emoji">🎂</div>
-      <p class="intro-overline">A SPECIAL DAY • A SPECIAL PERSON</p>
-      <h1>Something <span>Magical</span><br>is waiting...</h1>
-      <p class="intro-message">A little birthday surprise for</p>
-      <div class="intro-name">Nebuhan ✨</div>
-      <button id="open" class="primary-btn">Open Your Surprise <span>🎁</span></button>
-    </div>
-    <div class="intro-bottom">MADE WITH LOVE & LOTS OF SPARKLES</div>
-  </div>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div id="stars"></div>
 
-  <div id="glow"></div>
-  <canvas id="c"></canvas>
-  <div id="stars"></div>
-
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-top">
-      <span class="top-pill"><span class="live-dot"></span> TODAY IS ALL ABOUT YOU</span>
+    <!-- Intro Screen -->
+    <div class="intro-screen" id="introScreen">
+        <div class="intro-content">
+            <div class="intro-emoji">🎉 🎂 🎈</div>
+            <p class="intro-small">A SPECIAL DAY FOR</p>
+            <h1>Nebuhan</h1>
+            <p class="intro-message">Something special is waiting for you...</p>
+            <button class="open-button" id="openButton">
+                Open Your Surprise ✨
+            </button>
+        </div>
     </div>
 
-    <div class="hero-decoration decor-left">✦</div>
-    <div class="hero-decoration decor-right">✧</div>
+    <!-- Main Website -->
+    <main id="mainContent">
 
-    <div class="hero-label">LET THE CELEBRATION BEGIN</div>
+        <!-- Navigation -->
+        <header class="navbar">
+            <a href="#home" class="logo">Celebration<span>.</span></a>
 
-    <div class="birthday-icon">
-      <div class="icon-orbit orbit-one">✨</div>
-      <div class="icon-orbit orbit-two">⭐</div>
-      <div class="cake-icon">🎂</div>
-    </div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#message">Message</a>
+                <a href="#memories">Wishes</a>
+                <a href="#surprise">Surprise</a>
+            </nav>
+        </header>
 
-    <div class="age-wrap">
-      <div class="age-ring"></div>
-      <div class="age">
-        <span id="ageNum">20</span>
-        <small>YEARS</small>
-      </div>
-    </div>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
 
-    <h1 id="title">
-      <span class="line">Happy 20th Birthday,</span>
-      <span class="line name-line">Nebuhan!</span>
-    </h1>
+            <div class="hero-decoration decoration-one">✦</div>
+            <div class="hero-decoration decoration-two">✧</div>
+            <div class="hero-decoration decoration-three">♡</div>
 
-    <p id="typed" class="typed"></p>
+            <div class="hero-content">
 
-    <div class="hero-buttons">
-      <button class="primary-btn" onclick="party()">Celebrate Now <span>🎉</span></button>
-      <a class="secondary-btn" href="#message">Explore Your Surprise <span>↓</span></a>
-    </div>
+                <div class="top-label">
+                    <span></span>
+                    TODAY IS ALL ABOUT YOU
+                    <span></span>
+                </div>
 
-    <div class="scroll-hint">
-      <span></span>
-      SCROLL TO EXPLORE
-    </div>
-  </section>
+                <div class="age-badge">
+                    <span>20</span>
+                    <small>YEARS</small>
+                </div>
 
-  <!-- Birthday message -->
-  <section class="section reveal" id="message">
-    <div class="section-tag">01 / A LITTLE MESSAGE</div>
-    <h2>A day as special <span>as you!</span></h2>
-    <p class="section-subtitle">A few words for someone worth celebrating.</p>
+                <!-- Birthday Person Photo -->
+                <div class="profile-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500"
+                        alt="Birthday person">
+                </div>
 
-    <div class="message-card glass-card">
-      <div class="card-sparkle sparkle-one">✦</div>
-      <div class="card-sparkle sparkle-two">✧</div>
-      <div class="message-emoji">💌</div>
-      <p>
-        Nebuhan, happy 20th birthday! Wishing you a year filled with
-        wonderful memories, exciting opportunities, endless laughter,
-        and beautiful moments. Keep chasing your dreams, keep being
-        yourself, and never stop discovering how amazing life can be.
-        May this new chapter bring you everything good that you deserve.
-      </p>
-      <div class="message-sign">Have an amazing year ahead! 💜</div>
-    </div>
-  </section>
+                <p class="hero-subtitle">It's your special day!</p>
 
-  <!-- Reasons -->
-  <section class="section reveal">
-    <div class="section-tag">02 / THE LITTLE THINGS</div>
-    <h2>Reasons to <span>celebrate you</span></h2>
-    <p class="section-subtitle">Tap each card and discover a little message.</p>
+                <h1 class="hero-title">
+                    Happy Birthday
+                    <span>Nebuhan!</span>
+                </h1>
 
-    <div class="grid" id="reasons"></div>
-  </section>
+                <p class="hero-description" id="typingText"></p>
 
-  <!-- Wishes -->
-  <section class="section reveal">
-    <div class="section-tag">03 / WISHES & GOOD VIBES</div>
-    <h2>A little box of <span>happiness</span></h2>
-    <p class="section-subtitle">Every click brings a new birthday wish.</p>
+                <a href="#message" class="primary-button">
+                    Explore Your Day <span>↓</span>
+                </a>
 
-    <div class="wish-card glass-card">
-      <div class="wish-icon">🌈</div>
-      <div id="wish" class="wish">Your next little wish is waiting...</div>
-      <div class="wish-decoration">✦ ✧ ✦</div>
-    </div>
+            </div>
 
-    <button id="wishBtn" class="primary-btn wish-button">
-      Get a Birthday Wish <span>💫</span>
-    </button>
-  </section>
+            <div class="scroll-indicator">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
 
-  <!-- Gift -->
-  <section class="section reveal gift-section">
-    <div class="section-tag">04 / ONE LAST SURPRISE</div>
-    <h2>Your birthday gift <span>is here!</span></h2>
-    <p class="section-subtitle">Go on... tap the gift box.</p>
+        </section>
 
-    <div class="gift-area">
-      <div class="gift-glow"></div>
-      <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open birthday gift" onclick="openGift()">🎁</div>
-      <div class="gift-hint">TAP TO OPEN</div>
-    </div>
+        <!-- Message Section -->
+        <section class="message-section reveal" id="message">
 
-    <div class="glass-card surprise-card" id="surprise">
-      <div class="surprise-icon">🎊</div>
-      <h3>Surprise, Nebuhan!</h3>
-      <p>
-        Here's to 20 years of memories and a whole lot of new adventures.
-        May your days be colourful, your dreams be big, and your happiness
-        be endless. Keep shining and make this year unforgettable!
-      </p>
-      <div class="surprise-footer">HAPPY 20TH BIRTHDAY! 💜</div>
-    </div>
-  </section>
+            <div class="section-heading">
+                <p class="section-label">A LITTLE SOMETHING</p>
+                <h2>A Message <span>For You</span></h2>
+            </div>
 
-  <!-- Footer -->
-  <footer>
-    <div class="footer-stars">✦ ✧ ✦</div>
-    <h2>Keep <span>Shining!</span></h2>
-    <p>May your next chapter be your best one yet.</p>
-    <div class="footer-name">Nebuhan • 20</div>
-    <div class="footer-credit">MADE WITH 💜 BY MOHAMMAD FAYAZ</div>
-  </footer>
+            <div class="message-card">
+                <div class="message-icon">💌</div>
 
-  <script src="script.js"></script>
+                <h3>Dear Nebuhan,</h3>
+
+                <p>
+                    Today is not just another day. It's a celebration of
+                    you and another beautiful chapter of your life.
+                </p>
+
+                <p>
+                    May your new year bring you happiness, success,
+                    unforgettable memories and countless reasons to smile.
+                </p>
+
+                <p>
+                    Keep dreaming big, keep learning, and never stop
+                    being yourself.
+                </p>
+
+                <div class="message-ending">
+                    Have an amazing 20th birthday! 🎂
+                </div>
+
+                <div class="message-heart">💜</div>
+            </div>
+
+        </section>
+
+        <!-- Flip Cards -->
+        <section class="memories-section reveal" id="memories">
+
+            <div class="section-heading">
+                <p class="section-label">A FEW LITTLE REMINDERS</p>
+                <h2>Things To <span>Remember</span></h2>
+                <p class="section-description">
+                    Tap each card and discover a little birthday reminder.
+                </p>
+            </div>
+
+            <div class="cards-grid">
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <span>🌟</span>
+                            <h3>Dream Big</h3>
+                            <p>Tap to reveal</p>
+                        </div>
+                        <div class="flip-back">
+                            <h3>Your Dreams Matter</h3>
+                            <p>Keep believing in your goals. Great things take time.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <span>💖</span>
+                            <h3>Stay Happy</h3>
+                            <p>Tap to reveal</p>
+                        </div>
+                        <div class="flip-back">
+                            <h3>Choose Happiness</h3>
+                            <p>Enjoy the little moments and make beautiful memories.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <span>🚀</span>
+                            <h3>Keep Growing</h3>
+                            <p>Tap to reveal</p>
+                        </div>
+                        <div class="flip-back">
+                            <h3>Never Stop Learning</h3>
+                            <p>Every new experience is a chance to become better.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <span>🎨</span>
+                            <h3>Be Unique</h3>
+                            <p>Tap to reveal</p>
+                        </div>
+                        <div class="flip-back">
+                            <h3>Be Yourself</h3>
+                            <p>Your individuality makes your journey special.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <span>🏆</span>
+                            <h3>Stay Strong</h3>
+                            <p>Tap to reveal</p>
+                        </div>
+                        <div class="flip-back">
+                            <h3>You Can Do It</h3>
+                            <p>Challenges are part of every great journey. Keep going.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <span>🎉</span>
+                            <h3>Enjoy Life</h3>
+                            <p>Tap to reveal</p>
+                        </div>
+                        <div class="flip-back">
+                            <h3>Make Memories</h3>
+                            <p>Laugh often, explore more, and enjoy every chapter.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Random Wishes -->
+        <section class="wishes-section reveal">
+
+            <div class="section-heading">
+                <p class="section-label">A LITTLE EXTRA HAPPINESS</p>
+                <h2>Birthday <span>Wishes</span></h2>
+            </div>
+
+            <div class="wish-box">
+                <div class="wish-emoji" id="wishEmoji">✨</div>
+                <p id="wishText">May this year be filled with beautiful surprises!</p>
+
+                <button class="secondary-button" id="wishButton">
+                    Another Wish ✨
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Surprise Section -->
+        <section class="surprise-section reveal" id="surprise">
+
+            <div class="section-heading">
+                <p class="section-label">ONE LAST THING</p>
+                <h2>Your Birthday <span>Surprise</span></h2>
+                <p class="section-description">
+                    There is something waiting for you. Tap the gift!
+                </p>
+            </div>
+
+            <div class="gift-container" id="giftContainer">
+                <div class="gift-box">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow"></div>
+                </div>
+
+                <p class="gift-hint">TAP TO OPEN 🎁</p>
+            </div>
+
+            <div class="gift-message" id="giftMessage">
+                <div class="gift-message-icon">🎉</div>
+                <h3>Happy 20th Birthday!</h3>
+                <p>
+                    Here's to new beginnings, wonderful adventures,
+                    endless happiness and an incredible year ahead!
+                </p>
+                <span>Keep Shining, Nebuhan! 💜</span>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-stars">✦ ✧ ✦</div>
+            <h2>Keep Shining!</h2>
+            <p>May your world always be full of colour and happiness.</p>
+            <div class="footer-line"></div>
+            <small>MADE WITH 💜 BY MOHAMMAD FAYAZ</small>
+        </footer>
+
+    </main>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
 </body>
 </html>
